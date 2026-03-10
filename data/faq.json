@@ -1,0 +1,18 @@
+[
+  {
+    "question": "How do I reset my password?",
+    "answer": "Go to Settings > Account > Reset Password. You will receive an email within 2 minutes."
+  },
+  {
+    "question": "What models does ChatCopilot use?",
+    "answer": "ChatCopilot uses Google Gemini 1.5 Flash for fast responses and Gemini 1.5 Pro for complex reasoning tasks."
+  },
+  {
+    "question": "Is my data stored?",
+    "answer": "Chat logs are stored locally in a SQLite database for audit purposes. No data is sent to third parties."
+  },
+  {
+    "question": "How do I cancel my subscription?",
+    "answer": "You can cancel anytime from Settings > Billing > Cancel Plan. Your access continues until the end of the billing period."
+  }
+]

@@ -1,0 +1,24 @@
+Product: ChatCopilot Assistant
+Version: 2.0
+Release Date: January 2025
+
+Features:
+- Real-time streaming responses using Server-Sent Events
+- Tool calling support: local search and calculator
+- Audit logging for all chat turns
+- Prompt injection guardrails
+
+Pricing Plans:
+- Free: 100 messages per day
+- Pro: $19/month, unlimited messages
+- Enterprise: Custom pricing, dedicated support
+
+Technical Requirements:
+- Node.js 18 or higher
+- Minimum 512MB RAM
+- SQLite for audit logs
+
+Support:
+- Email: support@chatcopilot.ai
+- Docs: docs.chatcopilot.ai
+- Status: status.chatcopilot.ai
